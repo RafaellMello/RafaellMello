@@ -50,7 +50,7 @@ Confira mais projetos e detalhes no meu site pessoal:
 
 Quer conversar ou contratar meus serviços?  
 📧 E-mail: rafaellmellotrabalhos@gmail.com
-🔗 LinkedIn: [Acesso](https://www.linkedin.com/in/rafael-mello-a5b22330b/)
+🔗 LinkedIn: [Acesso](https://www.linkedin.com/in/rafael-mello-dev/)
 📱 Meu Site contendo os Projetos: [https://rafaelmello.site/](https://rafaelmello.site/)
 
 ---
